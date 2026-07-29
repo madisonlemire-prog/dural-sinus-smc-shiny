@@ -1,0 +1,20 @@
+cff-version: 1.0.1
+title: "Dural Sinus SMC Shiny"
+message: "If you use this software, please cite it as below."
+type: software
+
+authors:
+  - family-names: "Lemire"
+    given-names: "Madison"
+
+version: "1.0.1"
+
+doi: 10.5281/zenodo.21680629
+
+repository-code: "https://github.com/madisonlemire-prog/dural-sinus-smc-shiny"
+
+license: "MIT"
+
+abstract: >
+  Interactive R Shiny application for visualization and exploration of single-cell transcriptomic data from mouse dural sinus tissue, 
+with emphasis on sex-specific cellular and gene expression patterns. Data integrated from Pietilä et al. (2023) and Monaghan et al. (2026) available publicly.
