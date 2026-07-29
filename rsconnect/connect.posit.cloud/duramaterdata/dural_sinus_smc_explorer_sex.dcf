@@ -1,0 +1,12 @@
+name: dural_sinus_smc_explorer_sex
+title: Dural sinus SMC Explorer Sex
+username: duramaterdata
+account: duramaterdata
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 019fa5b9-9c11-7c1d-22eb-90529c7bc430
+bundleId:
+url: https://connect.posit.cloud/duramaterdata/content/019fa5b9-9c11-7c1d-22eb-90529c7bc430
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
